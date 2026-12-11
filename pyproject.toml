@@ -1,0 +1,16 @@
+[project]
+# Registry rule: the name should not contain "ComfyUI". The folder / repo can still be ComfyUI-ScreenCompositor.
+name = "screen-compositor"
+version = "0.1.0"
+description = "Puts a screen recording on the green phone, laptop or TV screen in a video, using the Screen Compositor API (paid, your own key)."
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/MisterZiv/ComfyUI-ScreenCompositor"
+Documentation = "https://screencompositor.app/docs"
+
+[tool.comfy]
+DisplayName = "Screen Compositor"
