@@ -13,4 +13,5 @@ Repository = "https://github.com/MisterZiv/ComfyUI-ScreenCompositor"
 Documentation = "https://screencompositor.app/docs"
 
 [tool.comfy]
+PublisherId = "screencompositor"
 DisplayName = "Screen Compositor"
